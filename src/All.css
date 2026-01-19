@@ -1,0 +1,137 @@
+ body{
+            background-color:#efe4e4;
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            margin-bottom: 20px;
+            /* display: flex;
+            justify-content: center;
+            align-items: center; */
+            font-family:Arial, Helvetica, sans-serif;
+        }
+    
+        h1{
+            color: rgb(75, 44, 44);
+            text-align: center;
+            margin-bottom:80px ;
+        }
+        h3{
+            color: rgb(75, 44, 44);
+            text-align: center;
+            margin-bottom:80px ;
+            border: 1px solid #5f2222;
+            border-radius: 2rem;
+        }
+        form{
+            display: flex;
+            flex-direction: column;
+            gap:30px
+        }
+        input{
+            margin-bottom: 15px;
+            padding: 10px;
+            border-radius: 5px;
+            background-color: #d8d8d8; 
+            border: 1px solid black;
+
+        }
+        button{
+            background-color: #5f2222;
+            color: white;
+            padding: 10px;
+            border-radius: 8px;
+        }
+        button:hover{
+            background-color: #f7bdbd;
+        }
+        .card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 10px;
+}
+
+
+.card-actions button:first-child {
+  background-color: transparent;
+  color: #582020;
+  border: 2px solid #582020;
+}
+
+.card-actions button:last-child {
+  background-color: #582020;
+  color: white;
+}
+
+.card-actions button:hover {
+  opacity: 0.85;
+}
+
+.card {
+  background-color: #a59b9b;
+  border-radius: 8px;
+  padding: 20px;
+  border: 1px solid #ddd;
+  text-align: center;
+}
+/* center page */
+.page-wrapper {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* card width control */
+.form-card {
+  width: 100%;
+  max-width: 420px;   /* 👈 controls width */
+  background-color: #a59b9b;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* mobile */
+@media (max-width: 480px) {
+  .form-card {
+    padding: 20px;
+  }
+}
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-card {
+  background: #a59b9b;
+  padding: 25px;
+  width: 90%;
+  max-width: 400px;
+  border-radius: 10px;
+}
+
+.modal-card h3 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.modal-card input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border-radius: 6px;
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: space-between;
+}
